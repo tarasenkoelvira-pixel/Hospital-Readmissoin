@@ -1,0 +1,11 @@
+
+# Jupyter checkpoint
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Системные файлы
+.DS_Store
+Thumbs.db
